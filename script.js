@@ -38,7 +38,7 @@ const artifacts = [
     title: "Resume & Cover Letter",
     path: "Professional Materials",
     href: "artifacts/resume-cover-letter/index.html",
-    status: "Updated October 2026",
+    status: "Updated December 2026",
     description:
       "Current resume covering completed undergraduate study, ongoing graduate study, and engineering experience, alongside an archived Evensol cover-letter example.",
     competencies: ["careerSelfDevelopment", "professionalism"],
@@ -88,9 +88,9 @@ const artifacts = [
     title: "Reflection Essay",
     path: "Reflection & Goals",
     href: "artifacts/reflection-essay/index.html",
-    status: "Final PDF linked",
+    status: "PDF titled Draft",
     description:
-      "Final reflection essay connecting Derek Martin's Musical Bot Encore capstone experience, NACE competencies, and future engineering goals.",
+      "Reflection essay connecting Derek Martin's Musical Bot Encore capstone experience, NACE competencies, and future engineering goals.",
     competencies: [
       "communication",
       "criticalThinking",
